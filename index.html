@@ -1,32 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
+  <head>
     <title>Smart Energy Monitor</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>Smart Energy Monitoring App ⚡</h1>
 
     <div class="form">
-        <input type="text" id="device" placeholder="Device Name">
-        <input type="number" id="power" placeholder="Power (Watts)">
-        <input type="number" id="hours" placeholder="Hours per Day">
-        <input type="number" id="days" placeholder="Days per Month">
-        <button onclick="addDevice()">Add Device</button>
+      <input type="text" id="device" placeholder="Device Name" />
+      <input type="number" id="power" placeholder="Power (Watts)" />
+      <input type="number" id="hours" placeholder="Hours per Day" />
+      <input type="number" id="days" placeholder="Days per Month" />
+      <button onclick="addDevice()">Add Device</button>
     </div>
 
     <h2>Device Consumption</h2>
     <table id="deviceTable">
-        <tr>
-            <th>Device</th>
-            <th>Energy (kWh)</th>
-        </tr>
+      <tr>
+        <th>Device</th>
+        <th>Energy (kWh)</th>
+      </tr>
     </table>
 
     <h3 id="totalEnergy">Total Energy: 0 kWh</h3>
     <h3 id="estimatedBill">Estimated Bill: Rs. 0</h3>
 
-<script src="script.js"></script>
-</body>
+    <p id="suggestion"></p>
+    <canvas id="energyChart" width="400" height="200"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+  </body>
 </html>
